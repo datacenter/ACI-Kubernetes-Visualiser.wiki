@@ -1,5 +1,5 @@
 # Steps 
-1.	Checkout main branch and pull in the latest changes.
+1.	Create a new branch form main
 2.	Update the helm/Chart.yml `version` and `appVersion` within the same file to match the latest github release version. 
 3.	Commit the change and create a PR to merge this change into main.
 4.	Once PR is approved and merged, checkout gh-pages branch.
